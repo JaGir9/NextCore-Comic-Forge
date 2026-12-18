@@ -14,15 +14,18 @@ beat adegan:
 - **6 panel:** montase, reaksi beruntun, komedi cepat, atau banyak beat kecil.
   Jangan memakai 6 panel bila wajah, aksi, atau teks menjadi terlalu kecil.
 
-Panel mengikuti adegan: kotak, persegi, oval, miring, diagonal, inset,
-full-bleed, splash, bertumpuk, tanpa bingkai, atau bentuk benda/ruang. Posisi
+Panel mengikuti adegan dan tidak selalu berupa persegi panjang yang disusun
+bertumpuk. Gunakan variasi profesional: garis miring/diagonal, panel kecil di
+dalam panel besar, inset melayang, panel tumpang tindih, kotak, persegi, oval,
+full-bleed, splash, bergerigi, tanpa bingkai, atau bentuk benda/ruang. Posisi
 boleh tidak simetris dan tidak selalu berupa grid lurus. Random berarti
 bervariasi dan beralasan, bukan kacau: tetap natural, rapi, sinkron, urutan
 baca jelas, pemilik dialog jelas, dan ruang lettering cukup.
 
 Sebelum art, catat alasan jumlah panel dan layout segmen pada panel script.
 QC layout memeriksa apakah panel terpenting mendapat ruang terbesar, panel
-kecil tidak memuat dialog panjang, inset tidak menutup aksi utama, dan layout
+kecil tidak memuat dialog panjang, inset/panel di dalam panel tidak menutup
+aksi utama, diagonal tidak memotong wajah atau tangan penting, dan layout
 tidak mengulang pola segmen sebelumnya tanpa alasan cerita.
 
 ## Kamera

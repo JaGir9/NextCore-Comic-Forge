@@ -1,6 +1,6 @@
 # Panel Script
 
-- Jenis chapter dan target segmen: prolog 8 / pendek 8–10 / standar 12 / besar 15 / klimaks 16–20
+- Jenis dan estimasi segmen: prolog rekomendasi 8 / chapter minimal 10, maksimal dinamis mengikuti beat
 - Segmen ke:
 - Jumlah panel: 1–6
 - Alasan jumlah panel:

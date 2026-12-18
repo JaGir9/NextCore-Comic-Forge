@@ -23,13 +23,11 @@ Tentukan dengan default masuk akal, tanyakan hanya yang mengubah arah:
   ukuran, dan bentuk panel dipilih dari kebutuhan adegan, bukan target tetap.
 - **Prolog:** 8 segmen sebagai rekomendasi default; 6 segmen untuk prolog
   ringkas, 9–10 segmen untuk dunia/timeline besar.
-- **Chapter pendek/bonus:** 8–10 segmen bila beat selesai lebih cepat.
-- **Chapter standar:** **12 segmen**, rekomendasi utama; biasanya sekitar
-  36–60 panel dengan target sehat kurang lebih 48 panel.
-- **Chapter besar:** 15 segmen untuk arc penting atau dua konflik besar.
-- **Chapter klimaks/final arc:** 16–20 segmen, maksimal 20. Jangan memakai
-  16–20 segmen sebagai standar semua chapter karena produksi, konsistensi,
-  dan QC menjadi jauh lebih berat.
+- **Chapter:** **minimal 10 segmen**, maksimal random/dinamis menyesuaikan
+  beat adegan. Jangan terpaku 12, 15, atau 20 segmen. Estimasi awal boleh
+  berubah saat produksi; chapter berhenti saat konflik selesai dan
+  cliffhanger-nya pas. QC tetap memeriksa filler, pacing, konsistensi, dan
+  apakah perpanjangan benar-benar dibutuhkan cerita.
 - **Adaptasi:** rights gate → struktur → bible → beat → panel.
 - **Repair:** panel/segmen terkecil yang menyelesaikan cacat.
 - **QC only:** jangan menggambar ulang tanpa diminta.

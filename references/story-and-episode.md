@@ -15,14 +15,16 @@ penasaran. Klimaks emosional berbeda dari klimaks aksi.
 Tokoh memilih dan menanggung harga. Antagonis punya tujuan/logika. Tokoh
 pendukung punya keinginan. Kemenangan punya harga moral/sosial.
 
-## Mesin chapter 12 segmen
+## Mesin chapter dinamis
 
-Rekomendasi default adalah **12 segmen per chapter standar**. Prolog memakai
-8 segmen sebagai default, chapter besar 15 segmen, dan chapter klimaks/final
-arc 16–20 segmen dengan batas maksimal 20. Chapter pendek/bonus boleh 8–10
-segmen bila beat selesai lebih cepat; jangan membuat filler demi angka.
+Satu chapter **minimal 10 segmen**; maksimalnya random/dinamis menyesuaikan
+beat adegan dan tidak terpaku 12, 15, atau 20 segmen. Prolog memakai 8 segmen
+sebagai rekomendasi default. Estimasi segmen chapter boleh berubah saat
+produksi bila konflik, emosi, aksi, atau cliffhanger membutuhkan ruang
+berbeda. Jangan membuat filler demi angka dan jangan memotong beat penting
+demi target buatan.
 
-Peta awal chapter standar:
+Peta awal chapter:
 
 Hook → lokasi/tujuan → hambatan → informasi/teknik → pilihan dan harga →
 pelaksanaan → komplikasi → pembuktian → reaksi/hasil → akibat baru →
@@ -31,9 +33,10 @@ cliffhanger.
 Sebelas beat itu tidak harus satu beat per segmen. Beat besar boleh memakai
 dua segmen, beat kecil boleh digabung, dan segmen splash boleh berdiri sendiri.
 Struktur boleh stabil; pembuka, hambatan, pembuktian, reaksi, dan cliffhanger
-berubah mengikuti sebab-akibat. Bila chapter melewati 12 segmen, catat alasan
-ceritanya pada beat sheet: konflik kedua, klimaks arc, final, atau kebutuhan
-emosi yang tidak bisa dipadatkan tanpa merusak sebab-akibat.
+berubah mengikuti sebab-akibat. Catat estimasi awal dan perubahan jumlah
+segmen pada beat sheet beserta alasan ceritanya: konflik kedua, klimaks arc,
+final, atau kebutuhan emosi yang tidak bisa dipadatkan tanpa merusak
+sebab-akibat.
 
 ## Misteri fair-play
 

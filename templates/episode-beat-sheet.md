@@ -1,8 +1,8 @@
 # Episode Beat Sheet
-- Jenis: prolog / chapter pendek / chapter standar / chapter besar / klimaks
-- Target segmen: prolog 8 / pendek 8–10 / standar 12 / besar 15 / klimaks 16–20
+- Jenis: prolog / chapter / chapter besar / klimaks
+- Estimasi segmen: prolog rekomendasi 8 / chapter minimal 10, maksimal dinamis mengikuti beat
 - Estimasi panel:
-- Alasan bila lebih dari 12 segmen:
+- Alasan perubahan estimasi segmen:
 - Hook:
 - Tujuan:
 - Hambatan:
