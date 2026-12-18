@@ -26,8 +26,11 @@ spesifik melalui Project Profile dan Signature Lock.
 - Unit produksi dan repair adalah panel/segmen, bukan seluruh chapter.
 - Wajah, siluet, tempat, dan suasana konsisten. Pakaian boleh berubah bila
   sebab adegan jelas dan dicatat.
-- Panel mengikuti adegan: boleh lurus, miring, diagonal, inset, splash, atau
-  tanpa bingkai, tetapi urutan baca dan pemilik dialog tidak boleh ambigu.
+- Satu segmen adalah satu gambar 9:16 berisi **1–6 panel maksimal**. Jumlah,
+  posisi, ukuran, dan bentuk panel random/dinamis menyesuaikan adegan; jangan
+  memaksa tepat 6 panel. Panel boleh full/splash, lurus, miring, diagonal,
+  inset, bertumpuk, atau tanpa bingkai, tetapi urutan baca dan pemilik dialog
+  tidak boleh ambigu.
 - Balon tidak menutupi wajah, tangan penting, petunjuk, senjata, atau aksi.
 - Benda solid tidak transparan kecuali sistem/hologram yang memang dirancang.
 - Jangan mengklaim konsistensi, lisensi, biaya, atau kemampuan backend tanpa
@@ -90,7 +93,10 @@ spesifik melalui Project Profile dan Signature Lock.
 - Episode pendek: 24–36 panel.
 - Episode standar: 48–72 panel.
 - Chapter panjang: 80–120 panel hanya bila bible dan QC stabil.
-- Segmen 9:16: 4–6 panel atau 1 splash + 2–3 panel pendukung.
+- Segmen 9:16: 1–6 panel maksimal dalam satu gambar. Panduan awal: 1 panel
+  full untuk splash/klimaks/cliffhanger, 2–3 panel untuk emosi/dialog lambat,
+  4–5 panel untuk adegan normal, dan 6 panel untuk dialog cepat/montase.
+  Jumlah segmen per episode/chapter mengikuti beat, bukan dipaksa tetap.
 - Master segmen Ryan: 1152×2048 bila profil proyek memintanya.
 - Final scroll: lebar 800–1080 px; slice mengikuti platform.
 

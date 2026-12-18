@@ -19,7 +19,8 @@ Tentukan dengan default masuk akal, tanyakan hanya yang mengubah arah:
 ## Lane
 
 - **Quick:** 1–12 panel, satu tokoh/beat, untuk strip, bonus, tes gaya.
-- **Segment:** 4–6 panel 9:16 atau splash + pendukung.
+- **Segment:** satu gambar 9:16 berisi 1–6 panel maksimal. Jumlah, posisi,
+  ukuran, dan bentuk panel dipilih dari kebutuhan adegan, bukan target tetap.
 - **Episode pendek:** 24–36 panel.
 - **Episode standar:** 48–72 panel.
 - **Chapter panjang:** 80–120 panel, hanya dengan bible/QC stabil.

@@ -1,6 +1,7 @@
 # QC Report
 - Cerita:
 - Signature/originalitas:
+- Layout 1–6 panel: jumlah, posisi, ukuran, bentuk, urutan baca, ruang teks:
 - Visual:
 - Continuity:
 - Lettering:
