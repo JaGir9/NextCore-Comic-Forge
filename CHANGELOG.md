@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0 — 2026-12-18
+
+- Rekomendasi panjang produksi dikunci: prolog 8 segmen, chapter standar
+  12 segmen, chapter besar 15 segmen, dan chapter klimaks/final arc 16–20
+  segmen dengan batas maksimal 20.
+- Chapter pendek/bonus boleh 8–10 segmen bila beat selesai lebih cepat;
+  filler demi mengejar angka dilarang.
+- Mesin episode diperbarui menjadi mesin chapter 12 segmen dengan alasan
+  tertulis bila chapter melewati 12 segmen.
+- Template beat sheet, panel script, dan QC report kini mencatat jenis
+  chapter, target segmen, estimasi panel, dan alasan perpanjangan.
+
 ## 1.1.0 — 2026-12-18
 
 - Format segmen diperjelas: satu gambar 9:16 berisi 1–6 panel maksimal.

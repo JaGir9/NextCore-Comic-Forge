@@ -90,13 +90,20 @@ spesifik melalui Project Profile dan Signature Lock.
 
 ## Satuan produksi default
 
-- Episode pendek: 24–36 panel.
-- Episode standar: 48–72 panel.
-- Chapter panjang: 80–120 panel hanya bila bible dan QC stabil.
-- Segmen 9:16: 1–6 panel maksimal dalam satu gambar. Panduan awal: 1 panel
-  full untuk splash/klimaks/cliffhanger, 2–3 panel untuk emosi/dialog lambat,
-  4–5 panel untuk adegan normal, dan 6 panel untuk dialog cepat/montase.
-  Jumlah segmen per episode/chapter mengikuti beat, bukan dipaksa tetap.
+- Prolog: **8 segmen** sebagai rekomendasi default; 6 segmen cukup untuk
+  prolog ringkas dan 9–10 segmen untuk prolog dengan dunia/timeline besar.
+- Chapter standar: **12 segmen** sebagai rekomendasi utama.
+- Chapter besar: **15 segmen** untuk arc penting, banyak tokoh, atau dua
+  konflik besar yang memang saling terhubung.
+- Chapter klimaks/final arc: 16–20 segmen, dengan **20 segmen sebagai batas
+  maksimal**, bukan standar semua chapter.
+- Chapter pendek/bonus: 8–10 segmen hanya bila beat memang selesai lebih cepat;
+  jangan menambah filler demi mengejar 12 segmen.
+- Segmen 9:16: 1–6 panel maksimal dalam satu gambar, rata-rata sehat 3–5
+  panel. Panduan awal: 1 panel full untuk splash/klimaks/cliffhanger, 2–3
+  panel untuk emosi/dialog lambat, 4–5 panel untuk adegan normal, dan 6 panel
+  untuk dialog cepat/montase. Chapter standar 12 segmen biasanya sekitar
+  36–60 panel, dengan target sehat kurang lebih 48 panel.
 - Master segmen Ryan: 1152×2048 bila profil proyek memintanya.
 - Final scroll: lebar 800–1080 px; slice mengikuti platform.
 

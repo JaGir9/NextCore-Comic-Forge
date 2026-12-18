@@ -21,9 +21,15 @@ Tentukan dengan default masuk akal, tanyakan hanya yang mengubah arah:
 - **Quick:** 1–12 panel, satu tokoh/beat, untuk strip, bonus, tes gaya.
 - **Segment:** satu gambar 9:16 berisi 1–6 panel maksimal. Jumlah, posisi,
   ukuran, dan bentuk panel dipilih dari kebutuhan adegan, bukan target tetap.
-- **Episode pendek:** 24–36 panel.
-- **Episode standar:** 48–72 panel.
-- **Chapter panjang:** 80–120 panel, hanya dengan bible/QC stabil.
+- **Prolog:** 8 segmen sebagai rekomendasi default; 6 segmen untuk prolog
+  ringkas, 9–10 segmen untuk dunia/timeline besar.
+- **Chapter pendek/bonus:** 8–10 segmen bila beat selesai lebih cepat.
+- **Chapter standar:** **12 segmen**, rekomendasi utama; biasanya sekitar
+  36–60 panel dengan target sehat kurang lebih 48 panel.
+- **Chapter besar:** 15 segmen untuk arc penting atau dua konflik besar.
+- **Chapter klimaks/final arc:** 16–20 segmen, maksimal 20. Jangan memakai
+  16–20 segmen sebagai standar semua chapter karena produksi, konsistensi,
+  dan QC menjadi jauh lebih berat.
 - **Adaptasi:** rights gate → struktur → bible → beat → panel.
 - **Repair:** panel/segmen terkecil yang menyelesaikan cacat.
 - **QC only:** jangan menggambar ulang tanpa diminta.

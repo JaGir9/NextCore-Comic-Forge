@@ -1,4 +1,5 @@
 # QC Report
+- Panjang chapter: target segmen, alasan perpanjangan, filler, pacing:
 - Cerita:
 - Signature/originalitas:
 - Layout 1–6 panel: jumlah, posisi, ukuran, bentuk, urutan baca, ruang teks:
