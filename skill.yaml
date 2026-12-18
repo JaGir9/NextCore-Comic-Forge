@@ -1,0 +1,9 @@
+name: nextcore_comicforge_universal
+title: NextCore ComicForge Universal
+version: 1.0.0
+description: Create original Indonesian-first manhwa, manhua, webtoon, manga-style, and hybrid comics with universal routing, Focus Packs, Mix Recipes, Signature Engine anti-generic/anti-template/anti-repetition controls, story and episode architecture, character/world bibles, continuity ledger, dynamic panels and gutter timing, AI visual consistency, complete dialogue balloons and lettering including transparent/semi-transparent/HUD/SFX, panel-by-panel production, independent QC and selective repair, project profiles, and scroll/9:16/slice/PDF export.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

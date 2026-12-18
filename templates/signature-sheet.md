@@ -1,0 +1,10 @@
+# Signature Sheet
+- Story fingerprint:
+- Character fingerprint:
+- World fingerprint:
+- Visual fingerprint:
+- Panel fingerprint:
+- Dialogue fingerprint:
+- Lettering fingerprint:
+- Novelty budget:
+- Repetition ledger:

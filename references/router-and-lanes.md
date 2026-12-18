@@ -1,0 +1,53 @@
+# Router dan Lane Produksi
+
+## Intake satu ronde
+
+Tentukan dengan default masuk akal, tanyakan hanya yang mengubah arah:
+
+- proyek baru atau lanjutan;
+- genre utama dan pendukung;
+- fokus atau mix;
+- format scroll, 9:16, halaman, strip, carousel, print;
+- panjang episode/segmen;
+- bahasa dialog dan audiens/rating;
+- platform dan ukuran export;
+- kecepatan vs kualitas;
+- tahap: ide, bible, beat, panel script, art, lettering, QC, repair, export;
+- backend gambar dan batas biaya bila relevan;
+- hak sumber untuk adaptasi/referensi.
+
+## Lane
+
+- **Quick:** 1–12 panel, satu tokoh/beat, untuk strip, bonus, tes gaya.
+- **Segment:** 4–6 panel 9:16 atau splash + pendukung.
+- **Episode pendek:** 24–36 panel.
+- **Episode standar:** 48–72 panel.
+- **Chapter panjang:** 80–120 panel, hanya dengan bible/QC stabil.
+- **Adaptasi:** rights gate → struktur → bible → beat → panel.
+- **Repair:** panel/segmen terkecil yang menyelesaikan cacat.
+- **QC only:** jangan menggambar ulang tanpa diminta.
+- **Export only:** jangan mengubah cerita/art.
+
+## Decision gates
+
+1. Janji genre dan audiens.
+2. Signature dan originalitas.
+3. Bible tokoh/dunia.
+4. Project Profile.
+5. Beat sheet episode.
+6. Panel script dan ruang lettering.
+7. Thumbnail/layout.
+8. Art tanpa teks.
+9. QC visual/continuity.
+10. Lettering.
+11. QC final dan keterbacaan HP.
+12. Export dan arsip.
+
+Keputusan awal yang berubah setelah art dibuat harus dicatat sebagai revisi,
+bukan diam-diam menggeser profil.
+
+## Router kata kunci
+
+Gunakan `scripts/route_request.py` sebagai bantuan awal, bukan pengganti
+penilaian. Router mengembalikan genre, fokus/mix, tahap, dan modul yang perlu
+dibaca.

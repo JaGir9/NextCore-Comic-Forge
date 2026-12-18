@@ -1,0 +1,12 @@
+# Episode Beat Sheet
+- Hook:
+- Tujuan:
+- Hambatan:
+- Informasi/teknik:
+- Pilihan dan harga:
+- Pelaksanaan:
+- Komplikasi:
+- Pembuktian:
+- Reaksi/hasil:
+- Akibat baru:
+- Cliffhanger:
